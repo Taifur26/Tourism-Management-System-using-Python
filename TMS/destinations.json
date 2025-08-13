@@ -1,0 +1,32 @@
+[
+    {
+        "id": "D001",
+        "name": "Bali Beach Resort",
+        "location": "Bali, Indonesia",
+        "description": "Beautiful beach resort with stunning ocean views",
+        "price": 1200.0,
+        "duration": 7,
+        "rating": 4.8,
+        "image_url": ""
+    },
+    {
+        "id": "D002",
+        "name": "Paris City Tour",
+        "location": "Paris, France",
+        "description": "Romantic city tour including Eiffel Tower and Louvre",
+        "price": 1500.0,
+        "duration": 5,
+        "rating": 4.7,
+        "image_url": ""
+    },
+    {
+        "id": "D003",
+        "name": "Tokyo Adventure",
+        "location": "Tokyo, Japan",
+        "description": "Explore the vibrant culture and technology of Tokyo",
+        "price": 2000.0,
+        "duration": 10,
+        "rating": 4.9,
+        "image_url": ""
+    }
+]
